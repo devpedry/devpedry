@@ -15,8 +15,6 @@ My background in quality inspection shaped how I work: I care about clear proces
 
 | Project | What it is |
 | --- | --- |
-| [OpenClaude](https://github.com/devpedry/openclaude) | Open-source coding-agent CLI with support for multiple AI providers. |
-| [REA](https://github.com/devpedry/rea) | Agent-powered reverse engineering for applications and native binaries. |
 | [Ballistic Lab MVP](https://github.com/devpedry/ballistic-lab-mvp) | Map-based azimuth and distance calculator for tactical applications. |
 | [InfnetFood](https://github.com/devpedry/InfnetFood) | React Native ordering flow with cart, checkout, mocked auth, and API integration. |
 | [Quiz Game Launcher](https://github.com/devpedry/quiz-game-launcher) | Python game launcher with difficulty-based trivia access. |
