@@ -12,7 +12,7 @@ As contas das 5.570 prefeituras do Brasil: quanto cada cidade arrecada e quanto 
 `Next.js` `Fastify` `PostgreSQL` `TypeScript` `ETL`
 
 ### 🏡 [Morar em](https://morarem.com.br)
-Compara os 5.571 municípios do Brasil e mais de 17 mil bairros para quem vai se mudar: saúde, escolas, comércio, renda, segurança, saneamento e clima, lado a lado e com a fonte oficial de cada número.
+Compara todos os municípios do Brasil e mais de 17 mil bairros para quem vai se mudar: saúde, escolas, comércio, renda, segurança, saneamento e clima, lado a lado e com a fonte oficial de cada número.
 
 `Astro` `React` `MapLibre` `TypeScript` `Cloudflare Workers`
 
