@@ -1,37 +1,45 @@
-# Hi, I'm Pedry 👋
+# Olá, eu sou o Lucas Pedry 👋
 
-Software Engineering student from Brazil, building practical software with a focus on **web development, mobile apps, automation, and cybersecurity**.
+Estudante de Engenharia de Software no Rio Grande do Sul. Construo sites e programas que resolvem problemas reais, quase sempre com dados públicos, automação e inteligência artificial aplicada.
 
-My background in quality inspection shaped how I work: I care about clear processes, attention to detail, and turning real-world problems into reliable solutions.
+Antes do código veio o chão de fábrica: trabalho com inspeção de qualidade, e isso moldou o meu jeito de construir software, com processo claro, atenção ao detalhe e cada número com a sua fonte.
 
-## What I work with
+## Projetos atuais
 
-- **Languages:** JavaScript, TypeScript, Python
-- **Frontend:** HTML, CSS, React, Next.js
-- **Backend & data:** Node.js, Fastify, PostgreSQL, ETL pipelines, OpenAPI
-- **Mobile:** React Native
-- **Interests:** backend development, automation, cybersecurity, and developer tools
+### 🏛️ [Prefeituras em Números](https://prefeiturasemnumeros.com.br)
+As contas das 5.570 prefeituras do Brasil: quanto cada cidade arrecada e quanto gasta, de 2015 a 2025, com mapas, rankings, comparador e [API pública](https://prefeiturasemnumeros.com.br/api). Dados do Tesouro Nacional (SICONFI), IBGE, INEP, TSE e CGU.
 
-## Featured projects
+`Next.js` `Fastify` `PostgreSQL` `TypeScript` `ETL`
 
-| Project | What it is |
-| --- | --- |
-| [Prefeituras em Números](https://prefeiturasemnumeros.com.br) | Live site with the public finances of all 5,570 Brazilian municipalities (2015–2025): maps, rankings, a city comparator and a [public API](https://prefeiturasemnumeros.com.br/api). Next.js, Fastify, PostgreSQL and ETL jobs over 10+ official data sources. Built and run solo; the code is private. |
-| [Ballistic Lab MVP](https://github.com/devpedry/ballistic-lab-mvp) | Map-based azimuth and distance calculator for tactical applications. |
-| [InfnetFood](https://github.com/devpedry/InfnetFood) | React Native ordering flow with cart, checkout, mocked auth, and API integration. |
-| [Quiz Game Launcher](https://github.com/devpedry/quiz-game-launcher) | Python game launcher with difficulty-based trivia access. |
-| [Tsiolkovsky Calculator](https://github.com/devpedry/Tsiolkovsky-Calculator) | Educational calculator based on the rocket equation. |
+### 🏡 [Morar em](https://morarem.com.br)
+Compara os 5.571 municípios do Brasil e mais de 17 mil bairros para quem vai se mudar: saúde, escolas, comércio, renda, segurança, saneamento e clima, lado a lado e com a fonte oficial de cada número.
 
-## Currently learning
+`Astro` `React` `MapLibre` `TypeScript` `Cloudflare Workers`
 
-TypeScript, Python, backend architecture, and practical cybersecurity.
+### ✅ [QualyGest](https://qualygest.com)
+Programa para Windows que reúne a documentação da qualidade de pequenas indústrias: PFMEA no formato AIAG-VDA com Prioridade de Ação, plano de controle gerado a partir do PFMEA e PPAP, com exportação para PDF e Excel.
 
-## Let's connect
+`Python` `PySide6` `SQLAlchemy` `SQLite`
+
+> Os três estão no ar e têm código privado. Os links levam aos sites.
+
+## Com o que eu trabalho
+
+- **Linguagens:** TypeScript, JavaScript, Python
+- **Web:** React, Next.js, Astro, Tailwind CSS
+- **Back-end e dados:** Node.js, Fastify, PostgreSQL, SQLite, pipelines de ETL, APIs
+- **Desktop e mobile:** PySide6, React Native
+- **Infra:** Cloudflare, GitHub Actions
+
+## Outros projetos públicos
+
+- [InfnetFood](https://github.com/devpedry/InfnetFood): app de pedidos em React Native e Expo, com carrinho, checkout e tema claro e escuro.
+- [LearnFlix](https://github.com/devpedry/LearnFlix): app em React para organizar trilhas de estudo e acompanhar o progresso ([ver no ar](https://devpedry.github.io/LearnFlix/)).
+- [Tsiolkovsky Calculator](https://github.com/devpedry/Tsiolkovsky-Calculator): calculadora da equação do foguete, com validação dos valores ([ver no ar](https://devpedry.github.io/Tsiolkovsky-Calculator/)).
+- [Quiz Game Launcher](https://github.com/devpedry/quiz-game-launcher): app em Python que só abre o jogo depois de um quiz de trivia.
+
+## Contato
 
 - 🌐 [pedry.dev](https://pedry.dev)
 - 💼 [LinkedIn](https://www.linkedin.com/in/pedry)
-- 📫 Open an issue or start a discussion in one of my repositories
-
----
-
-*Always learning, building, and improving one project at a time.*
+- 📫 contato@pedry.dev
